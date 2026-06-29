@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>WunderLearn Deutsch Schule — Learn German</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar-wrap" id="top">
+   <nav class="navbar" aria-label="Primary">
+  <a class="brand" href="#top" aria-label="WunderLearn Deutsch Schule">
+    <!-- Logo Image -->
+    <img src="/images/logo3.jpg" alt="WunderLearn Logo" class="brand-logo">
+    <span class="brand-text">
+      <span class="brand-title">WunderLearn</span>
+      <span class="brand-sub">Deutsch Schule</span>
+    </span>
+
+  </a>
+
+
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#courses">Courses</a>
+        <a class="nav-link" href="#why">Why Us</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-secondary" href="./login.html">Login / Signup</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-controls="navDrawer" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div class="nav-drawer" id="navDrawer" role="dialog" aria-modal="true" aria-label="Navigation">
+      <div class="nav-drawer-inner">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#courses">Courses</a>
+        <a class="nav-link" href="#why">Why Us</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="btn btn-secondary btn-block" href="./login.html">Login / Signup</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="float-shape s1"></div>
+        <div class="float-shape s2"></div>
+        <div class="float-shape s3"></div>
+        <div class="float-shape s4"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-left">
+          <div class="kicker reveal">Global-ready German education</div>
+          <h1 class="hero-title reveal">
+            Learn German Today, <span class="accent">Unlock Global Opportunities</span> Tomorrow
+          </h1>
+
+          <p class="hero-sub reveal">
+            Professional German language education for international success.
+          </p>
+
+          <div class="typing-wrap reveal" aria-label="Typing animation">
+            <span class="typing-label">Now typing:</span>
+            <span class="typing"> </span>
+          </div>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-gradient" href="/html/admission.html">Apply Now</a>
+            <a class="btn btn-ghost" href="#courses">Explore Courses</a>
+          </div>
+
+          <div class="hero-trust reveal">
+            <div class="trust-item">
+              <span class="dot"></span>
+              <span>Exam preparation</span>
+            </div>
+            <div class="trust-item">
+              <span class="dot"></span>
+              <span>Online & physical classes</span>
+            </div>
+            <div class="trust-item">
+              <span class="dot"></span>
+              <span>Certified instructors</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="hero-illustration" aria-hidden="true">
+            <div class="illus-card glass">
+              <div class="illus-top">
+                <span class="badge">A1 → A2</span>
+                <span class="badge badge-accent">Fast Track</span>
+              </div>
+              <div class="illus-mid">
+                <div class="mini-stat">
+                  <div class="mini-num"><span class="count" data-target="120">0</span>+</div>
+                  <div class="mini-label">Lessons</div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-num"><span class="count" data-target="98">0</span>%</div>
+                  <div class="mini-label">Success</div>
+                </div>
+              </div>
+              <div class="illus-bottom">
+                <span class="spark"></span>
+                <span class="illus-text">Your fluent future starts here.</span>
+              </div>
+            </div>
+
+            <div class="ui-card glass float-card c1">
+              <div class="ui-icon">✓</div>
+              <div class="ui-text">
+                <strong>Experienced</strong>
+                <span>Instructors</span>
+              </div>
+            </div>
+            <div class="ui-card glass float-card c2">
+              <div class="ui-icon">⏱</div>
+              <div class="ui-text">
+                <strong>Flexible</strong>
+                <span>Schedules</span>
+              </div>
+            </div>
+            <div class="ui-card glass float-card c3">
+              <div class="ui-icon">🌍</div>
+              <div class="ui-text">
+                <strong>International</strong>
+                <span>Opportunities</span>
+              </div>
+            </div>
+
+            <div class="illus-placeholder">
+              <div class="placeholder-badge">Hero Illustration Placeholder</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section soft" id="about" aria-label="About">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">A school built for real-world German</h2>
+          <p class="section-sub">Institution introduction, mission, and vision — designed to help you speak with confidence.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main reveal">
+            <p class="lead">
+              WunderLearn Deutsch Schule delivers structured German learning that fits your goals — from everyday communication to exam-level performance.
+            </p>
+            <div class="split">
+              <div class="panel">
+                <h3>Mission</h3>
+                <p>Make German education accessible, effective, and internationally aligned — with clear milestones and supportive coaching.</p>
+              </div>
+              <div class="panel">
+                <h3>Vision</h3>
+                <p>Empower learners to unlock opportunities through language — study, work, and global connections.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="icon-cards">
+            <article class="icon-card glass reveal">
+              <h4>Experienced instructors</h4>
+              <p>Guidance that turns grammar into fluency.</p>
+            </article>
+            <article class="icon-card glass reveal">
+              <h4>Flexible schedules</h4>
+              <p>Classes designed around your life.</p>
+            </article>
+            <article class="icon-card glass reveal">
+              <h4>Online & physical classes</h4>
+              <p>Choose your learning environment.</p>
+            </article>
+            <article class="icon-card glass reveal">
+              <h4>International opportunities</h4>
+              <p>Language pathways to global futures.</p>
+            </article>
+            <article class="icon-card glass reveal">
+              <h4>Exam preparation</h4>
+              <p>Support for exams with confidence.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="section" id="courses" aria-label="Courses">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Choose your level</h2>
+             </div>
+
+        <div class="courses-grid">
+          <article class="course-card glass reveal" style="--glow: rgba(37,99,235,.45)">
+            <div class="course-top">
+              <h3>A1 Beginner</h3>
+              <span class="course-level">Begin</span>
+            </div>
+            <div class="course-meta">
+              <div class="meta-item">Duration: 3 months</div>
+              <div class="meta-item">Tuition fee: <strong>KES 18,000</strong></div>
+            </div>
+            <div class="course-actions">
+              <a class="btn btn-gradient btn-sm" href="#contact">Enroll</a>
+            </div>
+          </article>
+
+          <article class="course-card glass reveal" style="--glow: rgba(245,158,11,.45)">
+            <div class="course-top">
+              <h3>A2 Elementary</h3>
+              <span class="course-level">Build</span>
+            </div>
+            <div class="course-meta">
+              <div class="meta-item">Duration: 3 months</div>
+              <div class="meta-item">Tuition fee: <strong>KES 18,000</strong></div>
+            </div>
+            <div class="course-actions">
+              <a class="btn btn-gradient btn-sm" href="#contact">Enroll</a>
+            </div>
+          </article>
+
+          <article class="course-card glass reveal" style="--glow: rgba(56,189,248,.45)">
+            <div class="course-top">
+              <h3>B1 Intermediate</h3>
+              <span class="course-level">Improve</span>
+            </div>
+            <div class="course-meta">
+              <div class="meta-item">Duration: 4 months</div>
+              <div class="meta-item">Tuition fee: <strong>KES 25,000</strong></div>
+            </div>
+            <div class="course-actions">
+              <a class="btn btn-gradient btn-sm" href="#contact">Enroll</a>
+            </div>
+          </article>
+
+          <article class="course-card glass reveal" style="--glow: rgba(16,185,129,.45)">
+            <div class="course-top">
+              <h3>B2 Upper Intermediate</h3>
+              <span class="course-level">Advance</span>
+            </div>
+            <div class="course-meta">
+              <div class="meta-item">Duration: 4 months</div>
+              <div class="meta-item">Tuition fee: <strong>KES 30,000</strong></div>
+            </div>
+            <div class="course-actions">
+              <a class="btn btn-gradient btn-sm" href="#contact">Enroll</a>
+            </div>
+          </article>
+
+          <article class="course-card glass reveal" style="--glow: rgba(168,85,247,.45)">
+            <div class="course-top">
+              <h3>C1 Advanced</h3>
+              <span class="course-level">Master</span>
+            </div>
+            <div class="course-meta">
+              <div class="meta-item">Duration: 5 months</div>
+              <div class="meta-item">Tuition fee: <strong>KES 35,000</strong></div>
+            </div>
+            <div class="course-actions">
+              <a class="btn btn-gradient btn-sm" href="#contact">Enroll</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section soft" id="why" aria-label="Why Choose Us">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Why choose us</h2>
+         </div>
+
+        <div class="stats-grid">
+          <div class="stat glass reveal">
+            <div class="stat-num"><span class="count" data-target="1200">0</span>+</div>
+            <div class="stat-label">Students Enrolled</div>
+          </div>
+          <div class="stat glass reveal">
+            <div class="stat-num"><span class="count" data-target="92">0</span>%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+          <div class="stat glass reveal">
+            <div class="stat-num"><span class="count" data-target="30">0</span>+</div>
+            <div class="stat-label">Certified Instructors</div>
+          </div>
+          <div class="stat glass reveal">
+            <div class="stat-num"><span class="count" data-target="85">0</span>+</div>
+            <div class="stat-label">International Opportunities</div>
+          </div>
+        </div>
+
+        <div class="reasons-grid">
+          <div class="reason glass reveal">
+            <h3>Structured learning</h3>
+            <p>Clear syllabus, consistent practice, and measurable progress.</p>
+          </div>
+          <div class="reason glass reveal">
+            <h3>Support that motivates</h3>
+            <p>Feedback loops, study plans, and a coach mindset.</p>
+          </div>
+          <div class="reason glass reveal">
+            <h3>Real exam readiness</h3>
+            <p>Exam-oriented lessons so you feel prepared on test day.</p>
+          </div>
+          <div class="reason glass reveal">
+            <h3>Modern learning delivery</h3>
+            <p>Online tools + in-person engagement when needed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials" aria-label="Testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Student testimonials</h2>
+          <p class="section-sub">A slider with smooth animated transitions.</p>
+        </div>
+
+        <div class="testimonial-wrap reveal">
+          <div class="testimonial-slider" id="testimonialSlider">
+            <button class="slider-btn prev" id="prevBtn" aria-label="Previous testimonial">‹</button>
+
+            <div class="slides" aria-live="polite">
+              <article class="testimonial active glass">
+                <div class="stars" aria-hidden="true">★★★★★</div>
+                <p class="quote">“I finally understood German structure. The lessons were clear and motivating.”</p>
+                <div class="profile">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <div class="profile-meta">
+                    <div class="name">Mary W.</div>
+                    <div class="role">A2 Learner</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial glass">
+                <div class="stars" aria-hidden="true">★★★★★</div>
+                <p class="quote">“The exam preparation was excellent. I felt confident during the test.”</p>
+                <div class="profile">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <div class="profile-meta">
+                    <div class="name">Daniel K.</div>
+                    <div class="role">B1 Learner</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial glass">
+                <div class="stars" aria-hidden="true">★★★★★</div>
+                <p class="quote">“Flexible schedules made it easy for me to continue learning while working.”</p>
+                <div class="profile">
+                  <div class="avatar" aria-hidden="true"></div>
+                  <div class="profile-meta">
+                    <div class="name">Sara L.</div>
+                    <div class="role">B2 Learner</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <button class="slider-btn next" id="nextBtn" aria-label="Next testimonial">›</button>
+          </div>
+
+          <div class="dots" id="dots" aria-label="Testimonial navigation"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section soft" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <div class="section-head">
+              <h2 class="section-title">Contact & apply</h2>
+              <p class="section-sub">WhatsApp, calls, email, plus a modern contact form.</p>
+            </div>
+
+            <div class="contact-methods">
+              <div class="contact-method glass">
+                <i class="fab fa-whatsapp" style="font-size:24px"></i>
+                <div>
+                  <div class="cm-label">WhatsApp</div>
+                  <a href="https://wa.me/254734798171" target="_blank" rel="noopener noreferrer">0734 798 171</a>
+                </div>
+              </div>
+              <div class="contact-method glass">
+                <i class="fas fa-phone" style="font-size:24px"></i>
+                <div>
+                  <div class="cm-label">Call</div>
+                  <div class="cm-value"><a href="tel:+254791478622">0791 478 622</a></div>
+                </div>
+              </div>
+              <div class="contact-method glass">
+                <i class="fas fa-envelope" style="font-size:24px"></i>
+                <div>
+                  <div class="cm-label">Email</div>
+                  <div class="cm-value"><a href="mailto:wunderlerndeutschschule@gmail.com">wunderlerndeutschschule@gmail.com</a></div>
+                </div>
+              </div>
+            </div>
+
+            <form class="form glass" id="contactForm" action="#" method="post">
+              <div class="form-row">
+                <label>
+                  <span>Name</span>
+                  <input name="name" type="text" placeholder="Your name" required />
+                </label>
+                <label>
+                  <span>Phone / WhatsApp</span>
+                  <input name="phone" type="tel" placeholder="e.g. 07xx xxx xxx" required />
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span>Choose your level</span>
+                  <select name="level" required>
+                    <option value="A1">A1 Beginner</option>
+                    <option value="A2">A2 Elementary</option>
+                    <option value="B1">B1 Intermediate</option>
+                    <option value="B2">B2 Upper Intermediate</option>
+                    <option value="C1">C1 Advanced</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Preferred class</span>
+                  <select name="mode" required>
+                    <option value="Online">Online</option>
+                    <option value="Physical">Physical</option>
+                    <option value="Hybrid">Hybrid</option>
+                  </select>
+                </label>
+              </div>
+              <label class="block">
+                <span>Message</span>
+                <textarea name="message" rows="5" placeholder="Tell us about your goals and availability..." required></textarea>
+              </label>
+
+              <button class="btn btn-gradient" type="submit">
+                Send message
+              </button>
+             </form>
+
+            <div class="newsletter glass reveal">
+              <h3>Newsletter</h3>
+              <p>Get updates on new intakes and learning tips.</p>
+              <form class="newsletter-form" action="#" method="post">
+                <input type="email" placeholder="Your email" required />
+                <button class="btn btn-secondary" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="contact-right reveal">
+  <div class="map glass">
+    
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.23456789!2d37.6500!3d-0.3333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1827b9d2c7b1f7d5%3A0x1234567890abcdef!2sChuka%2C%20Kenya!5e0!3m2!1sen!2ske!4v1719660000000!5m2!1sen!2ske"
+      width="100%"
+      height="300"
+      style="border:0; border-radius:20px;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+  </div>
+</div>
+
+            <div class="contact-quick glass">
+              <h3>Quick actions</h3>
+              <div class="quick-actions">
+                <a class="btn btn-ghost" href="./admission.html">Admission Info</a>
+                <a class="btn btn-gradient" href="./login.html">Start Learning</a>
+              </div>
+              <ul class="quick-list">
+                <li>Clear weekly targets</li>
+                <li>Friendly progress tracking</li>
+                <li>Exam-focused practice</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <!-- Logo Image -->
+    <img src="/images/logo3.jpg" alt="WunderLearn Logo" class="brand-logo">
+        <div>
+          <div class="footer-title">WunderLearn Deutsch Schule</div>
+          <div class="footer-sub">Learn German with confidence — globally.</div>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="footer-head">Navigation</div>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#courses">Courses</a>
+          <a href="#why">Why Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">Contact</div>
+<a href="https://wa.me/254734798171" target="_blank" rel="noopener noreferrer">WhatsApp: 0734 798 171</a>
+          <a href="tel:+254791478622">Call: 0791 478 622</a>
+          <a href="mailto:wunderlerndeutschschule@gmail.com">Email: wunderlerndeutschschule@gmail.com</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">Social</div>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter">Twitter/X</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> WunderLearn Deutsch Schule. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
+

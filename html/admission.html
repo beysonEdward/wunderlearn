@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>WunderLearn Deutsch Schule — Student Admission</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar-wrap" id="top">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="./index.html" aria-label="WunderLearn Deutsch Schule">
+        <img src="/images/logo3.jpg" alt="WunderLearn Logo" class="brand-logo">
+        <span class="brand-text">
+          <span class="brand-title">WunderLearn</span>
+          <span class="brand-sub">Deutsch Schule</span>
+        </span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link" href="./index.html#home">Home</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#courses">Courses</a>
+        <a class="nav-link" href="./index.html#why">Why Us</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-secondary" href="./login.html">Login / Signup</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-controls="navDrawer" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="nav-drawer" id="navDrawer" role="dialog" aria-modal="true" aria-label="Navigation">
+      <div class="nav-drawer-inner">
+        <a class="nav-link" href="./index.html#home">Home</a>
+        <a class="nav-link" href="./index.html#about">About</a>
+        <a class="nav-link" href="./index.html#courses">Courses</a>
+        <a class="nav-link" href="./index.html#why">Why Us</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+        <a class="btn btn-secondary btn-block" href="./login.html">Login / Signup</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admission-page">
+    <section class="section" aria-label="Admission form">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom:18px">
+          <h2 class="section-title">Student Admission</h2>
+          <p class="section-sub">Complete the steps below. Your details will be reviewed before submission.</p>
+        </div>
+
+        <!-- Progress + Steps -->
+        <div class="admission-shell">
+          <div class="admission-card glass reveal">
+            <div class="admission-top">
+              <div class="steps-meta" aria-label="Step progress">
+                <div class="progress-wrap" role="progressbar" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+                  <div class="progress-bar" id="admissionProgress"></div>
+                </div>
+                <div class="step-badges" id="stepBadges" aria-hidden="true">
+                  <span class="step-badge is-active" data-step="1">1</span>
+                  <span class="step-badge" data-step="2">2</span>
+                  <span class="step-badge" data-step="3">3</span>
+                  <span class="step-badge" data-step="4">4</span>
+                  <span class="step-badge" data-step="5">5</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="admission-form-wrap">
+              <form id="admissionForm" action="#" method="post" novalidate>
+                <!-- STEP 1 -->
+                <section class="step-panel is-active" data-step="1" aria-label="Personal details">
+                  <h3 class="admission-step-title"><i class="fa-solid fa-user"></i> Personal Details</h3>
+
+                  <div class="form-row">
+                    <label>
+                      <span>Full Name</span>
+                      <input name="fullName" type="text" placeholder="e.g. John Mwangi" required />
+                    </label>
+                    <label>
+                      <span>Date of Birth</span>
+                      <input name="dateOfBirth" type="date" required />
+                    </label>
+                  </div>
+
+                  <div class="form-row">
+                    <label>
+                      <span>Gender</span>
+                      <select name="gender" required>
+                        <option value="" selected disabled>Select...</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                      </select>
+                    </label>
+                    <label>
+                      <span>Nationality</span>
+                      <input name="nationality" type="text" placeholder="e.g. Kenyan" required />
+                    </label>
+                  </div>
+
+                  <div class="form-row">
+                    <label>
+                      <span>National ID / Passport Number</span>
+                      <input name="nationalId" type="text" placeholder="e.g. 12345678" required />
+                    </label>
+                    <label>
+                      <span>Phone Number</span>
+                      <input name="phone" type="tel" placeholder="e.g. 07xx xxx xxx" required />
+                    </label>
+                  </div>
+
+                  <div class="form-row">
+                    <label>
+                      <span>Email Address</span>
+                      <input name="email" type="email" placeholder="e.g. name@email.com" required />
+                    </label>
+                    <label>
+                      <span>Physical Address</span>
+                      <input name="physicalAddress" type="text" placeholder="Street / Estate / Town" required />
+                    </label>
+                  </div>
+                </section>
+
+                <!-- STEP 2 -->
+                <section class="step-panel" data-step="2" aria-label="Academic details">
+                  <h3 class="admission-step-title"><i class="fa-solid fa-graduation-cap"></i> Academic Details</h3>
+
+                  <div class="form-row">
+                    <label>
+                      <span>Selected Course</span>
+                      <select name="course" required>
+                        <option value="" selected disabled>Select course...</option>
+                        <option value="A1 Beginner">A1 Beginner</option>
+                        <option value="A2 Elementary">A2 Elementary</option>
+                        <option value="B1 Intermediate">B1 Intermediate</option>
+                        <option value="B2 Upper Intermediate">B2 Upper Intermediate</option>
+                        <option value="C1 Advanced">C1 Advanced</option>
+                      </select>
+                    </label>
+                    <label>
+                      <span>Preferred Learning Mode</span>
+                      <select name="learningMode" required>
+                        <option value="" selected disabled>Select mode...</option>
+                        <option value="Online">Online</option>
+                        <option value="Physical">Physical</option>
+                        <option value="Group">Group</option>
+                        <option value="Private">Private</option>
+                      </select>
+                    </label>
+                  </div>
+
+                  <label>
+                    <span>Preferred Study Time</span>
+                    <select name="studyTime" required>
+                      <option value="" selected disabled>Select time...</option>
+                      <option value="Morning">Morning</option>
+                      <option value="Afternoon">Afternoon</option>
+                      <option value="Evening">Evening</option>
+                      <option value="Weekend">Weekend</option>
+                    </select>
+                  </label>
+
+                  <p class="form-note">
+                    Tip: You can still adjust your preferences after admission—our team will confirm your schedule.
+                  </p>
+                </section>
+
+                <!-- STEP 3 -->
+                <section class="step-panel" data-step="3" aria-label="Document uploads">
+                  <h3 class="admission-step-title"><i class="fa-solid fa-file-arrow-up"></i> Document Uploads</h3>
+
+                  <div class="upload-grid">
+                    <div class="upload-card glass">
+                      <label class="upload-drop" for="passportPhoto">
+                        <span class="upload-icon"><i class="fa-regular fa-image"></i></span>
+                        <span class="upload-title">Passport Photo</span>
+                        <span class="upload-sub">JPG/PNG (max. 5MB)</span>
+                      </label>
+                      <input id="passportPhoto" class="upload-input" name="passportPhoto" type="file" accept="image/*" required />
+                      <div class="upload-preview">
+                        <div class="upload-file-row">
+                          <span class="upload-file-label">Uploaded:</span>
+                          <span class="upload-file-name" id="passportPhotoName">—</span>
+                        </div>
+                        <img id="passportPhotoPreview" class="upload-img-preview" alt="Passport preview" />
+                      </div>
+                    </div>
+
+                    <div class="upload-card glass">
+                      <label class="upload-drop" for="nationalIdCopy">
+                        <span class="upload-icon"><i class="fa-regular fa-id-badge"></i></span>
+                        <span class="upload-title">National ID Copy</span>
+                        <span class="upload-sub">PDF/JPG/PNG (max. 5MB)</span>
+                      </label>
+                      <input id="nationalIdCopy" class="upload-input" name="nationalIdCopy" type="file" accept="application/pdf,image/*" required />
+                      <div class="upload-preview">
+                        <div class="upload-file-row">
+                          <span class="upload-file-label">Uploaded:</span>
+                          <span class="upload-file-name" id="nationalIdCopyName">—</span>
+                        </div>
+                        <div id="nationalIdCopyAnim" class="upload-anim" aria-hidden="true"></div>
+                      </div>
+                    </div>
+
+                    <div class="upload-card glass">
+                      <label class="upload-drop" for="academicCertificates">
+                        <span class="upload-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span class="upload-title">Academic Certificates</span>
+                        <span class="upload-sub">PDF/JPG/PNG (max. 5MB)</span>
+                      </label>
+                      <input id="academicCertificates" class="upload-input" name="academicCertificates" type="file" accept="application/pdf,image/*" required />
+                      <div class="upload-preview">
+                        <div class="upload-file-row">
+                          <span class="upload-file-label">Uploaded:</span>
+                        <span class="upload-file-name" id="academicCertificatesName">—</span>
+
+                        </div>
+                        <div id="academicCertificatesAnim" class="upload-anim" aria-hidden="true"></div>
+                      </div>
+                    </div>
+
+                    <div class="upload-card glass">
+                      <label class="upload-drop" for="birthCertificate">
+                        <span class="upload-icon"><i class="fa-solid fa-baby"></i></span>
+                        <span class="upload-title">Birth Certificate</span>
+                        <span class="upload-sub">PDF/JPG/PNG (max. 5MB)</span>
+                      </label>
+                      <input id="birthCertificate" class="upload-input" name="birthCertificate" type="file" accept="application/pdf,image/*" required />
+                      <div class="upload-preview">
+                        <div class="upload-file-row">
+                          <span class="upload-file-label">Uploaded:</span>
+                          <span class="upload-file-name" id="birthCertificateName">—</span>
+                        </div>
+                        <div id="birthCertificateAnim" class="upload-anim" aria-hidden="true"></div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <p class="form-note">Uploaded file names will appear automatically. Upload previews animate after selection.</p>
+                </section>
+
+                <!-- STEP 4 -->
+                <section class="step-panel" data-step="4" aria-label="Payment details">
+                  <h3 class="admission-step-title"><i class="fa-solid fa-money-check-dollar"></i> Payment Details</h3>
+
+                  <div class="payment-card glass">
+                    <div class="payment-row">
+                      <div class="payment-item">
+                        <div class="payment-label">M-PESA Paybill</div>
+                        <div class="payment-value" id="mpesaPaybill">522522</div>
+                      </div>
+                      <div class="payment-action">
+                        <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="#mpesaPaybill">
+                          Copy
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="payment-row">
+                      <div class="payment-item">
+                        <div class="payment-label">Account Number</div>
+                        <div class="payment-value" id="mpesaAccount">1344463266</div>
+                      </div>
+                      <div class="payment-action">
+                        <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="#mpesaAccount">
+                          Copy
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="payment-instructions">
+                      <h4>Payment Instructions</h4>
+                      <ol>
+                        <li>Go to M-PESA menu and choose <strong>Pay Bill</strong>.</li>
+                        <li>Enter the <strong>Paybill number</strong> and the <strong>Account number</strong>.</li>
+                        <li>Send your payment, then upload your <strong>Proof of Payment</strong> in Step 3.</li>
+                      </ol>
+                    </div>
+
+                    <div class="payment-note">
+                      After submitting, our team will confirm your admission within 24–48 hours.
+                    </div>
+                  </div>
+                </section>
+
+                <!-- STEP 5 -->
+                <section class="step-panel" data-step="5" aria-label="Review and submit">
+                  <h3 class="admission-step-title"><i class="fa-solid fa-list-check"></i> Review & Submit</h3>
+
+                  <div class="review-grid">
+                    <div class="review-card glass">
+                      <h4>Summary Preview</h4>
+                      <div class="summary-list" id="summaryList" aria-live="polite">
+                        <div class="summary-item"><span class="k">Full Name</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Date of Birth</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Gender</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Nationality</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">National ID / Passport</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Phone</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Email</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Physical Address</span><span class="v">—</span></div>
+                        <div class="summary-separator" aria-hidden="true"></div>
+                        <div class="summary-item"><span class="k">Course</span><span class="v">—</span></div>
+
+                        <div class="summary-item"><span class="k">Learning Mode</span><span class="v">—</span></div>
+                        <div class="summary-item"><span class="k">Study Time</span><span class="v">—</span></div>
+                      </div>
+                    </div>
+
+                    <div class="submit-card glass">
+                      <h4>Confirmation</h4>
+                      <label class="confirm-check">
+                        <input id="confirmCheckbox" type="checkbox" required />
+                        <span>I confirm that the information provided is accurate.</span>
+                      </label>
+                      <button class="btn btn-gradient btn-block" id="finalSubmit" type="submit">
+                        Submit Admission Request
+                      </button>
+                      <div class="mini-legal">
+                        By submitting, you agree to be contacted about your admission.
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Footer step nav -->
+                <div class="admission-nav" role="navigation" aria-label="Form step navigation">
+                  <button class="btn btn-ghost" type="button" id="backBtn" disabled>
+                    <i class="fa-solid fa-arrow-left"></i> Back
+                  </button>
+
+                  <div class="admission-nav-right">
+                    <div class="hint" id="stepHint" aria-hidden="true"></div>
+                    <button class="btn btn-gradient" type="button" id="nextBtn">
+                      Next <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success modal -->
+  <div class="success-modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle" aria-hidden="true">
+    <div class="success-modal-inner">
+      <div class="success-icon" aria-hidden="true">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h3 id="successTitle">Admission Request Submitted!</h3>
+      <p class="success-text">Thank you. Our team will review your documents and contact you shortly.</p>
+      <button class="btn btn-gradient" type="button" id="successClose">Done</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/images/logo3.jpg" alt="WunderLearn Logo" class="brand-logo">
+        <div>
+          <div class="footer-title">WunderLearn Deutsch Schule</div>
+          <div class="footer-sub">Learn German with confidence — globally.</div>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <div class="footer-head">Navigation</div>
+          <a href="./index.html#home">Home</a>
+          <a href="./index.html#about">About</a>
+          <a href="./index.html#courses">Courses</a>
+          <a href="./index.html#why">Why Us</a>
+          <a href="./index.html#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">Contact</div>
+          <a href="https://wa.me/254734798171" target="_blank" rel="noopener noreferrer">WhatsApp: 0734 798 171</a>
+          <a href="tel:+254791478622">Call: 0791 478 622</a>
+          <a href="mailto:wunderlerndeutschschule@gmail.com">Email: wunderlerndeutschschule@gmail.com</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">Social</div>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter/X">Twitter/X</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> WunderLearn Deutsch Schule. All rights reserved.</div>
+       </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/admission.js"></script>
+</body>
+</html>
+
+
